@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Lengkap - Nexus Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-dark text-white">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent border-bottom border-secondary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">NEXUS.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="produk.html">Katalog</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 pt-5">
+        <h2 class="text-center fw-bold mb-4 mt-4 text-primary">Katalog Produk</h2>
+
+        <div class="text-center mb-5">
+            <div class="btn-group flex-wrap shadow" role="group">
+                <button onclick="filter('all')" class="btn btn-outline-primary active">Semua</button>
+                <button onclick="filter('laptop')" class="btn btn-outline-primary">Laptop</button>
+                <button onclick="filter('hp')" class="btn btn-outline-primary">HP</button>
+                <button onclick="filter('gaming')" class="btn btn-outline-primary">Gaming</button>
+                <button onclick="filter('elektronik')" class="btn btn-outline-primary">Elektronik</button>
+            </div>
+        </div>
+
+        <div class="row g-4" id="produk-container">
+            
+            <div class="col-md-3 col-6 produk-item" data-kat="hp">
+                <div class="card">
+                    <img src="img/s25.png" class="card-img-top" alt="Samsung">
+                    <div class="card-body">
+                        <h5 class="card-title">Samsung S25 Ultra</h5>
+                        <p class="card-text-price">Rp 12.500.000</p>
+                        <button onclick="pesanWA('Samsung S25 Ultra')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="hp">
+                <div class="card">
+                    <img src="img/ip17.jpg" class="card-img-top" alt="iPhone">
+                    <div class="card-body">
+                        <h5 class="card-title">iPhone 17 Pro Max</h5>
+                        <p class="card-text-price">Rp 16.000.000</p>
+                        <button onclick="pesanWA('iPhone 17 Pro Max')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="hp">
+                <div class="card">
+                    <img src="https://akcdn.detik.net.id/visual/2024/02/26/xiaomi-14-ultra_169.png?w=1200" class="card-img-top" alt="Xiaomi">
+                    <div class="card-body">
+                        <h5 class="card-title">Xiaomi 14 Ultra</h5>
+                        <p class="card-text-price">Rp 11.000.000</p>
+                        <button onclick="pesanWA('Xiaomi 14 Ultra')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="hp">
+                <div class="card">
+                    <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/P9P9PThumbnail_16x9_Opt2_2.width-1300.jpg" class="card-img-top" alt="Pixel">
+                    <div class="card-body">
+                        <h5 class="card-title">Google Pixel 9</h5>
+                        <p class="card-text-price">Rp 14.000.000</p>
+                        <button onclick="pesanWA('Google Pixel 9')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="hp">
+                <div class="card">
+                    <img src="https://www.oppo.com/content/dam/oppo/en/mkt/newsroom/press/oppo-hasselblad-hypertone-camera-system/9-800x450.jpg?" class="card-img-top" alt="Oppo">
+                    <div class="card-body">
+                        <h5 class="card-title">Oppo Find X7</h5>
+                        <p class="card-text-price">Rp 13.000.000</p>
+                        <button onclick="pesanWA('Oppo Find X7')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="laptop">
+                <div class="card">
+                    <img src="https://www.jagatreview.com/wp-content/uploads/2023/06/macbook-air-15.webp" class="card-img-top" alt="MacBook">
+                    <div class="card-body">
+                        <h5 class="card-title">MacBook Air M2</h5>
+                        <p class="card-text-price">Rp 15.000.000</p>
+                        <button onclick="pesanWA('MacBook Air M2')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="laptop">
+                <div class="card">
+                    <img src="https://asset-2.tstatic.net/shopping/foto/bank/images/ilsutrasi-kelebihan-dell-xps-13.jpg" class="card-img-top" alt="Dell">
+                    <div class="card-body">
+                        <h5 class="card-title">Dell XPS 13</h5>
+                        <p class="card-text-price">Rp 19.000.000</p>
+                        <button onclick="pesanWA('Dell XPS 13')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="laptop">
+                <div class="card">
+                    <img src="https://asset.kompas.com/crops/GkhuLJXyhfzxxzVCTqKWqcnqIV0=/0x37:1426x987/1200x800/data/photo/2024/05/21/664c06c263edf.jpg" class="card-img-top" alt="Surface">
+                    <div class="card-body">
+                        <h5 class="card-title">Microsoft Surface</h5>
+                        <p class="card-text-price">Rp 17.500.000</p>
+                        <button onclick="pesanWA('Surface Laptop')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="laptop">
+                <div class="card">
+                    <img src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1601536990/zejizfiiafmzyl0pi2rg.jpg" class="card-img-top" alt="Huawei">
+                    <div class="card-body">
+                        <h5 class="card-title">Huawei MateBook</h5>
+                        <p class="card-text-price">Rp 14.000.000</p>
+                        <button onclick="pesanWA('Huawei MateBook')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="laptop">
+                <div class="card">
+                    <img src="https://dlcdnwebimgs.asus.com/gain/ff090834-6fef-43b5-be5a-95d3c828d15d/" class="card-img-top" alt="Asus">
+                    <div class="card-body">
+                        <h5 class="card-title">Asus ZenBook Duo</h5>
+                        <p class="card-text-price">Rp 23.000.000</p>
+                        <button onclick="pesanWA('Asus Zenbook')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="gaming">
+                <div class="card">
+                    <img src="https://mmc.tirto.id/image/otf/720x0,q80/2025/01/17/nintendo-switch-2_ratio-16x9.jpg" class="card-img-top" alt="Switch">
+                    <div class="card-body">
+                        <h5 class="card-title">Nintendo Switch 2</h5>
+                        <p class="card-text-price">Rp 8.000.000</p>
+                        <button onclick="pesanWA('Nintendo Switch 2')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="gaming">
+                <div class="card">
+                    <img src="https://cms-assets.xboxservices.com/assets/34/4d/344d0e61-f7d2-475f-9e88-2f1bbedb3d5f.png?n=HeroAndImageCard-large-l-794x447-16x9-01.png" class="card-img-top" alt="Xbox">
+                    <div class="card-body">
+                        <h5 class="card-title">Xbox Series X</h5>
+                        <p class="card-text-price">Rp 5.500.000</p>
+                        <button onclick="pesanWA('Xbox Series X')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="gaming">
+                <div class="card">
+                    <img src="https://www.lg.com/content/dam/channel/wcms/ph/monitors/ultragear-gaming/34gs95qe-b/gallery/ultragear-34gs95qe-gallery-01-2010.jpg/jcr:content/renditions/thum-1600x1062.jpeg" class="card-img-top" alt="Monitor">
+                    <div class="card-body">
+                        <h5 class="card-title">Monitor LG OLED</h5>
+                        <p class="card-text-price">Rp 30.000.000</p>
+                        <button onclick="pesanWA('Monitor LG UltraGear Oled')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="gaming">
+                <div class="card">
+                    <img src="https://assets.goal.com/images/v3/blt9033dcb9b28c66cc/f61138da5e0a3af7c7c83b6166f1cb03dbfee30f.jpg?auto=webp&format=pjpg&width=3840&quality=60" class="card-img-top" alt="PS5">
+                    <div class="card-body">
+                        <h5 class="card-title">PlayStation 5</h5>
+                        <p class="card-text-price">Rp 9.500.000</p>
+                        <button onclick="pesanWA('PS5')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="gaming">
+                <div class="card">
+                    <img src="https://jagatplay.com/wp-content/uploads/2023/11/steam-deck-oled.jpg" class="card-img-top" alt="Steam Deck">
+                    <div class="card-body">
+                        <h5 class="card-title">Steam Deck OLED</h5>
+                        <p class="card-text-price">Rp 8.000.000</p>
+                        <button onclick="pesanWA('Steam Deck')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="elektronik">
+                <div class="card">
+                    <img src="img/keyb.jpg" class="card-img-top" alt="Keyboard">
+                    <div class="card-body">
+                        <h5 class="card-title">Keyboard Mechanical</h5>
+                        <p class="card-text-price">Rp 850.000</p>
+                        <button onclick="pesanWA('Keyboard Mech')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="elektronik">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHRo5Tuk9kA77SKLPZkav3F7Xi34ggn_yPMw&s" class="card-img-top" alt="Mouse">
+                    <div class="card-body">
+                        <h5 class="card-title">Mouse Logitech MX</h5>
+                        <p class="card-text-price">Rp 1.200.000</p>
+                        <button onclick="pesanWA('Mouse Logitech')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="elektronik">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTj6k_X0kubK6NChsPVjB6pi67KTmoMm5Reg&s" class="card-img-top" alt="Headphone">
+                    <div class="card-body">
+                        <h5 class="card-title">Sony WH-1000XM5</h5>
+                        <p class="card-text-price">Rp 4.500.000</p>
+                        <button onclick="pesanWA('Sony Headphone')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="elektronik">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZf3-DyADBvaNmphZbUcPLaB38IeTDReUGyQ&s" class="card-img-top" alt="Smartwatch">
+                    <div class="card-body">
+                        <h5 class="card-title">Samsung Watch 6</h5>
+                        <p class="card-text-price">Rp 3.500.000</p>
+                        <button onclick="pesanWA('Samsung Watch')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 produk-item" data-kat="elektronik">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGqCNncL6ltzgeXXmQDx6YgCbIijerMuQrqg&s" class="card-img-top" alt="GoPro">
+                    <div class="card-body">
+                        <h5 class="card-title">GoPro Hero 12</h5>
+                        <p class="card-text-price">Rp 6.000.000</p>
+                        <button onclick="pesanWA('GoPro Hero 12')" class="btn btn-outline-primary w-100 btn-sm mt-auto-custom">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="bg-black py-4 mt-5 border-top border-secondary text-center text-muted">
+        <p class="mb-0">&copy; 2025 Nexus Store.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
